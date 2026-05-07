@@ -213,28 +213,48 @@
   }
   .btn {
     display: inline-block;
-    padding: 18px 40px;
+    padding: 18px 42px;
     border-radius: 50px;
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
     transition: all 0.3s;
     cursor: pointer;
     font-family: inherit;
     border: 2px solid transparent;
+    text-shadow: 0 1px 0 rgba(0,0,0,0.05);
   }
   .btn-primary {
     background: var(--accent);
-    color: var(--secondary);
-  }
-  .btn-primary:hover { background: var(--secondary); color: var(--accent); border-color: var(--accent); }
-  .btn-outline {
-    background: transparent;
-    color: var(--accent);
+    color: #ffffff;
     border-color: var(--accent);
+    box-shadow: 0 6px 18px rgba(15, 132, 191, 0.35);
   }
-  .btn-outline:hover { background: var(--secondary); color: #ffffff; }
+  .btn-primary:hover {
+    background: #ffffff;
+    color: var(--secondary);
+    border-color: #ffffff;
+    box-shadow: 0 8px 22px rgba(255, 255, 255, 0.4);
+  }
+  /* Quando il btn-primary è dentro una sezione SCURA (servizi navy), forziamo bianco */
+  .servizi .btn-primary:hover {
+    background: #ffffff;
+    color: var(--secondary);
+    border-color: #ffffff;
+  }
+  .btn-outline {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(6px);
+    color: #ffffff;
+    border-color: #ffffff;
+    font-weight: 700;
+  }
+  .btn-outline:hover {
+    background: #ffffff;
+    color: var(--secondary);
+    border-color: #ffffff;
+  }
 
   /* ============ SECTION GENERICA ============ */
   section { padding: 120px 1%; }
@@ -413,17 +433,18 @@
   .servizio-card:hover .servizio-icon-circle { background: var(--secondary); color: var(--accent); }
   .servizio-name {
     color: #ffffff;
-    font-size: 18px;
-    font-weight: 600;
+    font-size: 19px;
+    font-weight: 700;
     transition: color 0.5s;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
   }
   .servizi-cta { margin-top: 50px; }
 
   /* ============ STAT BAND ============ */
   .stat-band {
-    background: linear-gradient(135deg, var(--accent) 0%, #51BDE4 100%);
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
     padding: 80px 0;
-    color: var(--secondary);
+    color: #ffffff;
   }
   .stat-grid {
     display: grid;
@@ -435,13 +456,13 @@
     font-size: 80px;
     font-weight: 700;
     line-height: 1;
-    color: var(--secondary);
+    color: #ffffff;
     letter-spacing: -2px;
     margin-bottom: 8px;
   }
   .stat-item p {
     font-size: 14px;
-    color: var(--secondary);
+    color: rgba(255,255,255,0.92);
     text-transform: uppercase;
     font-weight: 600;
     letter-spacing: 1.5px;
@@ -487,14 +508,15 @@
     top: 18px;
     left: 18px;
     background: var(--accent);
-    color: var(--secondary);
-    padding: 5px 14px;
+    color: #ffffff;
+    padding: 6px 16px;
     border-radius: 50px;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
     z-index: 2;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   }
   .marchio-body { padding: 26px 24px 30px; }
   .marchio-body h3 {
@@ -513,10 +535,15 @@
   .marchio-link {
     color: var(--accent);
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
+    padding: 10px 0;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+    transition: all 0.3s;
   }
+  .marchio-link:hover { color: var(--secondary); border-color: var(--secondary); }
   .marchio-link::after { content: " →"; }
 
   /* ============ RECENSIONI ============ */
@@ -656,12 +683,13 @@
     top: 18px;
     right: 18px;
     background: var(--accent);
-    color: var(--secondary);
-    padding: 6px 16px;
+    color: #ffffff;
+    padding: 7px 18px;
     border-radius: 50px;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
   }
   .sede-body { padding: 30px 26px; }
   .sede-body h4 {
@@ -695,7 +723,13 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
+    padding: 10px 18px;
+    background: rgba(15, 132, 191, 0.12);
+    border-radius: 50px;
+    display: inline-block;
+    transition: all 0.3s;
   }
+  .sede-link:hover { background: var(--accent); color: #ffffff; }
 
   /* ============ BLOG ============ */
   .blog-section { padding: 120px 0; }
@@ -744,14 +778,19 @@
     line-height: 1.4;
   }
   .blog-link {
-    padding: 0 26px 28px;
+    margin: 0 26px 28px;
     color: var(--accent);
     font-size: 14px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
+    padding: 10px 18px;
+    background: rgba(15, 132, 191, 0.12);
+    border-radius: 50px;
     display: inline-block;
+    transition: all 0.3s;
   }
+  .blog-link:hover { background: var(--accent); color: #ffffff; }
   .blog-cta { text-align: center; margin-top: 60px; }
 
   /* ============ FOOTER ============ */
