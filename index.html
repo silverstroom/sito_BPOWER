@@ -30,10 +30,12 @@
 
   /* ============ TOP BAR (su sfondo nero, come template) ============ */
   .topbar {
-    background: var(--dark);
+    background: linear-gradient(135deg, rgba(10, 15, 31, 0.85) 0%, rgba(6, 48, 100, 0.78) 100%);
     color: #ffffff;
     padding: 14px 0;
     font-size: 14px;
+    position: relative;
+    backdrop-filter: blur(2px);
   }
   .topbar-wrapper {
     max-width: 1320px;
@@ -90,8 +92,14 @@
 
   /* ============ HEADER NAVBAR (capsula bianca sticky) ============ */
   .header-wrapper {
-    background: var(--dark);
-    padding: 0 0 30px;
+    background-color: var(--dark);
+    background-image:
+      linear-gradient(135deg, rgba(10, 15, 31, 0.45) 0%, rgba(6, 48, 100, 0.55) 100%),
+      url('https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?w=1920&q=80');
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+    padding: 0 0 50px;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -165,7 +173,7 @@
     display: flex;
     align-items: flex-end;
     padding: 100px 1% 7%;
-    margin-top: -30px;
+    margin-top: -50px;
   }
   .hero::before {
     content: "";
