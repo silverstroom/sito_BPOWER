@@ -94,14 +94,14 @@
   .header-wrapper {
     background-color: var(--dark);
     background-image:
-      linear-gradient(135deg, rgba(10, 15, 31, 0.4) 0%, rgba(6, 48, 100, 0.5) 100%),
+      linear-gradient(90deg, rgba(6, 48, 100, 0.75) 0%, rgba(6, 48, 100, 0.35) 60%, rgba(6, 48, 100, 0.15) 100%),
       url('https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?w=1920&q=80');
     background-size: cover;
-    background-position: center 40%;
+    background-position: center center;
     background-repeat: no-repeat;
-    padding: 0 0 80px;
-    position: sticky;
-    top: 0;
+    background-attachment: fixed;
+    padding: 0 0 30px;
+    position: relative;
     z-index: 100;
   }
   .nav-capsule {
@@ -167,14 +167,17 @@
 
   /* ============ HERO FULL-HEIGHT ============ */
   .hero {
-    min-height: 100vh;
-    background: url('https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?w=1920&q=80') center/cover no-repeat;
+    min-height: 92vh;
+    background-image: url('https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?w=1920&q=80');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
     background-attachment: fixed;
     position: relative;
     display: flex;
     align-items: flex-end;
     padding: 100px 1% 7%;
-    margin-top: -80px;
+    margin-top: -30px;
   }
   .hero::before {
     content: "";
