@@ -94,12 +94,12 @@
   .header-wrapper {
     background-color: var(--dark);
     background-image:
-      linear-gradient(135deg, rgba(10, 15, 31, 0.45) 0%, rgba(6, 48, 100, 0.55) 100%),
+      linear-gradient(135deg, rgba(10, 15, 31, 0.4) 0%, rgba(6, 48, 100, 0.5) 100%),
       url('https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?w=1920&q=80');
     background-size: cover;
     background-position: center 40%;
     background-repeat: no-repeat;
-    padding: 0 0 50px;
+    padding: 0 0 80px;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -168,18 +168,19 @@
   /* ============ HERO FULL-HEIGHT ============ */
   .hero {
     min-height: 100vh;
-    background: url('https://images.unsplash.com/photo-1605618826115-fb9e0c4f4e0f?w=1920&q=80') center/cover no-repeat;
+    background: url('https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?w=1920&q=80') center/cover no-repeat;
+    background-attachment: fixed;
     position: relative;
     display: flex;
     align-items: flex-end;
     padding: 100px 1% 7%;
-    margin-top: -50px;
+    margin-top: -80px;
   }
   .hero::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(6, 48, 100, 0.85) 11%, rgba(6, 48, 100, 0) 94%);
+    background: linear-gradient(90deg, rgba(6, 48, 100, 0.75) 0%, rgba(6, 48, 100, 0.35) 60%, rgba(6, 48, 100, 0.15) 100%);
     z-index: 1;
   }
   .hero-content {
